@@ -169,4 +169,4 @@ The backend exposes the following RESTful API endpoints:
 ---
 
 Thank you for checking out the project!
-s
+
